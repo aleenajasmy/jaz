@@ -1,35 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aleena Jasmy – Web Design Portfolio</title>
-<meta name="description" content="Selected website projects by Aleena Jasmy. Click a project to open the live site.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&family=IBM+Plex+Mono:wght@400&display=swap">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#fff;color:#111;font:16px/1.5 Inter,system-ui,sans-serif}
-a{color:inherit;text-decoration:none}.w{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
-header{padding:64px 0 40px;border-bottom:1px solid #ddd}
-.m{font:13px "IBM Plex Mono",monospace;color:#6d6a66}
-h1{font-size:clamp(40px,8vw,96px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:12px 0 16px}
-header p{max-width:52ch;color:#555;margin:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px;padding:48px 0 80px}
-.card{display:block;border:1px solid #ddd}.card:hover{border-color:#111}.card:focus-visible{outline:2px solid #e8590c;outline-offset:3px}
-.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#fff}
-.card div{padding:16px 18px;border-top:1px solid #ddd}.card h2{margin:0 0 4px;font-size:20px;font-weight:500}.card p{margin:0;color:#555;font-size:14px}
-.tag{margin-top:10px;display:block}footer{border-top:1px solid #ddd;padding:24px 0 40px}
-</style>
-</head>
-<body>
-<header><div class="w"><p class="m">[portfolio]</p><h1>Aleena Jasmy</h1><p>UI/UX designer building responsive websites. Pick a project to open the live site.</p></div></header>
-<main class="w"><div class="grid" id="g"></div></main>
-<footer><div class="w m">© 2026 Aleena Jasmy</div></footer>
-<script>
-/* To add a project: copy a line, change the values, and put the site in its own folder. */
-const projects=[
- {title:"AUREL Furniture Store",text:"Responsive e-commerce site with catalog, product pages, bag and checkout.",link:"aurel/",img:"aurel/thumb.jpg",tags:"E-commerce · Responsive"}
-];
-document.getElementById('g').innerHTML=projects.map(p=>`<a class="card" href="${p.link}"><img src="${p.img}" alt="${p.title} preview" loading="lazy"><div><h2>${p.title}</h2><p>${p.text}</p><span class="m tag">${p.tags}</span></div></a>`).join('');
-</script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Lune Jewels</title>
+<meta name="claude:search" content="Lune Jewels jewelry store landing page. Visitors browse new arrivals, categories and bestsellers, save favourites.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:ital,wght@0,400;0,600;1,500&family=Poppins:wght@400;600&family=Montserrat:wght@400&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body id="top">
+<div class="bar"><div class="track"><span>BUY TWO GET ONE FREE | <em>FREE SHIPPING ON ORDERS ABOVE $200</em> | WE SHIP WORLDWIDE</span><span aria-hidden="true">BUY TWO GET ONE FREE | <em>FREE SHIPPING ON ORDERS ABOVE $200</em> | WE SHIP WORLDWIDE</span></div></div>
+<header><button id="menu" aria-label="Menu" aria-expanded="false">☰</button><a href="#top" class="logo"><img src="images/logo.png" alt="Lune Jewels"></a><div class="tools"><button class="ic" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 1 0 0-13M15.5 15.5 21 21"/></svg></button><a class="ic" aria-label="Wishlist" href="wishlist.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S3 14.5 3 8.8C3 6 5 4 7.6 4c1.900 0 3.500 1 4.400 2.600C12.900 5 14.500 4 16.400 4 19 4 21 6 21 8.800 21 14.500 12 20 12 20Z"/></svg><i id="wish"></i></a><a class="ic" aria-label="Bag" href="bag.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4ZM8.500 10V7a3.500 3.500 0 0 1 7 0v3"/></svg><i id="cartn"></i></a></div><form id="search" role="search" hidden><input type="search" placeholder="Search jewelry" aria-label="Search jewelry"><output></output></form></header>
+<div class="hero wrap"><img src="images/hero.webp" alt="Model wearing a sculpted gold earring" ><nav><a href="#top">HOME</a><a href="#best">BEST SELLERS</a><a href="collections.html">COLLECTIONS</a><a href="#foot">CONTACT</a></nav><div class="cta"><h1>SCULPTED GOLD FOR THE<br>MODERN USE</h1><a class="btn" href="collections.html">SHOP</a></div></div>
+<section class="wrap" id="new"><div class="head"><h2>SHOP NEW ARRIVALS</h2><div class="arrows"><button data-d="1" aria-label="Scroll right">›</button></div></div><div class="grid"></div></section>
+<section class="wrap" id="cat"><div class="head"><h2>SHOP BY CATEGORY</h2></div><div class="cats"><a href="collections.html?cat=Bracelets"><img src="images/cat-1.webp" alt="Bracelets" draggable="false"><span>BRACELETS</span></a><a href="collections.html?cat=Bangles"><img src="images/cat-2.webp" alt="Bangles" draggable="false"><span>BANGLES</span></a><a href="collections.html?cat=Rings"><img src="images/cat-3.webp" alt="Rings" draggable="false"><span>RINGS</span></a><a href="collections.html?cat=Hoops"><img src="images/cat-4.webp" alt="Hoops" draggable="false"><span>HOOPS</span></a><a href="collections.html?cat=Necklaces"><img src="images/cat-5.webp" alt="Necklace" draggable="false"><span>NECKLACE</span></a></div></section>
+<section class="wrap" id="best"><div class="head"><h2>BESTSELLERS</h2><div class="arrows"><button data-d="1" aria-label="Scroll right">›</button></div></div><div class="grid"></div></section>
+<section class="wrap" id="look"><div class="head"><h2>SHOP BY THE LOOK</h2></div><div class="lw"><div class="looks"></div></div></section>
+<section class="club"><p><strong>The Lune Club</strong> join early access to new<br>drops and 10% off on your first order</p><form class="join"><input type="email" required placeholder="Your email" aria-label="Email"><button>JOIN</button><output></output></form></section>
+<section class="story" id="story"><p>History says fine jewelry is for occasions.<br>We say forget occasions, Gift your damn self.</p><div><h2>OUR STORY</h2><img src="images/story-1.webp" alt="Model in layered jewelry" ><img src="images/story-2.webp" alt="Necklaces on stone" ></div><p>Each piece is handicrafted, fairly priced and made to wear forever.<br>so you can make everyday a luxury and look good doing it.</p></section>
+<footer id="foot"><div><img src="images/logo.png" alt="Lune Jewels"><p>Modern essentials for the<br>everyday women.</p></div><div><h4>SHOP</h4><a href="#top">New Arrivals</a><a href="#top">Best Sellers</a><a href="collections.html">Collections</a></div><div><h4>SUPPORT</h4><a href="#top">FAQ</a><a href="#top">Virtual Shopping</a><a href="#top">Shipping and Returning</a><a href="#top">Jewelry Care</a></div><div><h4>CONNECT</h4><p>Sign up to get our newsletter<br>and 10% discount</p><form class="mini"><input type="email" required placeholder="Email Address" aria-label="Email"><button>JOIN</button><output></output></form><div class="social"><i>f</i><i>◎</i><i>P</i><i>t</i></div></div></footer>
+<dialog id="qv" aria-label="Product"><button class="qx" aria-label="Close">×</button><div class="qp"><img alt=""></div><div class="qi"><h3></h3><b></b><a target="_blank" rel="noopener">WATCH THE REEL</a></div></dialog><script src="looks.js"></script><script src="products.js"></script><script src="script.js"></script><script src="bag.js"></script><script src="wish.js"></script></body></html>
